@@ -3,13 +3,12 @@ services:
     name: instagram-direct-media-viewer
     env: node
     plan: free
-    rootDir: nodejsprojesi
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
-      # Provide your TOKEN_JSON in Render dashboard as a secret
+      # Set TOKEN_JSON in Render dashboard as a Secret
       # - key: TOKEN_JSON
       #   value: '{"authorization":"IGT:2:...","user-agent":"Instagram ..."}'
